@@ -27,7 +27,7 @@ Route::get('dashboard', function () {
 require __DIR__.'/settings.php';
 require __DIR__.'/auth.php';
 
-Route::get('/admin-pesan-secret', function () {
+Route::get('/admin', function () {
     $messages = \App\Models\ContactMessage::latest()->get();
 
     return view('admin.responses.index', compact('messages'));
