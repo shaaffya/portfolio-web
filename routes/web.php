@@ -30,5 +30,5 @@ require __DIR__.'/auth.php';
 Route::get('/admin-pesan-secret', function () {
     $messages = \App\Models\ContactMessage::latest()->get();
 
-    return view('admin.index', compact('messages'));
+    return view('admin.responses.index', compact('messages'));
 })->middleware('auth.basic');
